@@ -1,4 +1,4 @@
-                                                  ## PYTHON LAB-1 ## 
+                                                 ## PYTHON LAB-1 ## 
 NAME : SINDHUJA THOUTULA 
 CLASS ID : 48
 
@@ -30,7 +30,7 @@ INPUT/OUTPUT SCREENSHOTS :
 4) ![](https://github.com/SindhujaThoutula/PYTHON-LAB-1/blob/master/Python%204.PNG)
 
 
-1) CODE SNIPPET :
+1) CODE SNIPPET : While loops are here used to hence represent the password from the given requirements through Python language
 
 SpecialSym=['$','@','!','*']
 while True:
@@ -58,7 +58,7 @@ while True:
         print(password)
         break
 
-2) CODE SNIPPET 
+2) CODE SNIPPET : Here using the lists, we tried to implement the middle word, the largest word and the reverse sequence of the words using var%2, sortedwords, [::-1].
 
 sentence=input("State the sentence: ")
 list1=sentence.split()
@@ -81,7 +81,7 @@ for m in range(var2):
     print(list2)
     n=n+1
 
-3)CODE SNIPPET 
+3)CODE SNIPPET : We used the lists here too to implement Python language to find out the common elements from two different lists and also to find out the uncommon elements from two different lists. These are also found using same_list.append, diff_list.append etc.
 
 P1=['Saketh','Surya','Sindhu','Pavan','Ankitha','Bachina','Akash']
 W1=['Anjan','Aditi','Pavan','Ankitha','Rohith','Valli']
@@ -105,7 +105,7 @@ print(same_list)
 print(diff_list)
 
 
-4)CODE SNIPPET 
+4)CODE SNIPPET : The triplets from the following given numbers are found such that their sum equals to zero using Python language by the usage of basic for loops and if, while statements and printing the results.
 
 x = [-1, 0, 3, 2, 1, -3, -4]
 result = []
